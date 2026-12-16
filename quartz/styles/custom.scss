@@ -1,68 +1,106 @@
+@use "./base.scss";
 @use "./variables.scss" as *;
-
+@use "sass:map";
 // put your custom CSS here!
 
-h1, h2, h3, h4, h5, h6 {
-  display: flow-root;
+// -- Morrowind Modding Wiki SCSS Modules for cooler things-- //
+ @use "./custom/infobox-callout.scss";
+ @use "./custom/image-adjustments.scss";
+ @use "./custom/callout-adjustments.scss";
+ @use "./custom/column-callout.scss";
+ @use "./custom/caption-callout.scss";
+
+
+// expands to match wide monitors better (I think)
+@media all and ($desktop) {
+  body div#quartz-root.page div#quartz-body {
+    width: min(100%, calc(#{map.get($breakpoints, desktop)} + 700px));
+    max-width: min(100%, calc(#{map.get($breakpoints, desktop)} + 700px));
+    padding: 0 auto;
+  }
 }
 
-blockquote.callout.infobox[data-callout-metadata="wikipedia"] {
-    text-align: start !important;
-    margin: -0.5em 0 2em 0 !important;
-    padding: 0 !important;
-    border: 1px solid var(--table, var(--background-modifier-border)) !important;
-    background-color: var(--callout-color);
-    z-index: 100;
+/* 1. Remove the default background highlight for internal links and tag links */
+body a.internal
+{
+    background-color: transparent !important;
+    /* Optional: Quartz adds padding/radius for the highlight;
+       setting to 0 keeps the text alignment tight when the highlight is gone. */
+    padding: 0;
+    border-radius: 4px;
+    transition: background-color 0.2s ease; /* Makes the highlight fade in smoothly */
+}
 
-    @media (min-width: calc(640px)) {
-        margin: 0.5em 0 1em 35px !important;
-        max-width: 320px !important;
-        width: auto !important;
-        float: right !important;
-        clear: right !important;
+/*  Infobox callout fix 2: Reset Quartz's default callout box styles specifically for ITS infoboxes */
+.callout[data-callout~="infobox"] {
+  border: none !important;
+  background-color: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+
+  /* Retain grid and layout mechanics for child content elements */
+  & > .callout-content {
+    display: grid;
+
+    & > :first-child {
+      margin-top: 0;
     }
+  }
+}
 
-    @media (max-width: calc(639px)) {
-        width: 100% !important;
-        max-width: 100% !important;
-        min-width: 100% !important;
-        float: none !important;
-        position: relative !important;
-        display: flex !important;
-        flex-flow: column nowrap !important;
-        z-index: 0 !important;
+// Style changes to fix comma separated values in Bases having extra spaces //
+
+/* Fix Bases comma-separated lists wrapping before commas */
+.bases-table td .bases-list {
+  display: inline !important;
+}
+
+.bases-table td .bases-text,
+.bases-table td .bases-separator {
+  display: inline !important;
+}
+  /* Ensure sub-file links remain clickable */
+  a.nav-file-title.tree-item-self {
+    pointer-events: auto !important;
+    cursor: pointer !important;
+  }
+
+/* Hide footer completely on mobile viewports */
+@media all and (max-width: 800px) {
+  footer {
+    display: none !important;
+  }
+}
+
+
+
+
+
+// temp fix: Give the Quartz v5 Explorer container a solid background with ITS Theme
+html[saved-theme="dark"] {
+  // Keep callouts at normal stacking order so they never hide behind page backgrounds
+  .callout,
+  [data-callout] {
+    position: relative;
+    z-index: auto;
+  }
+
+  // Raise the Explorer container and its drawer/panel above callouts
+  .explorer[data-quartz-plugin="explorer"] {
+    position: relative;
+    z-index: 200;
+
+    .explorer-content {
+      z-index: 210;
+      background-color: var(--side-bar, var(--background-primary, rgb(26, 30, 36))) !important;
+      opacity: 1 !important;
     }
+  }
+}
 
-    .callout-title {
-        display: none !important;
-        background: initial !important;
-    }
-
-    .callout-content {
-        vertical-align: middle !important;
-        unicode-bidi: isolate !important;
-        padding: 0 !important;
-        border: 0 !important;
-        font-size: 0.9em !important;
-        background: initial !important;
-
-        h1 {
-            font-size: 1.25em !important;
-            padding: 7px 10px !important;
-            font-weight: bold !important;
-            width: 100% !important;
-        }
-
-        h4 {
-            line-height: normal !important;
-            padding: 0.2em !important;
-            width: 100% !important;
-            font-weight: bold !important;
-            font-size: inherit !important;
-        }
-
-        thead {
-            display: none !important;
-        }
-    }
+@media (max-width: 800px) {
+  html[saved-theme="dark"] .explorer[data-quartz-plugin="explorer"] .explorer-content {
+    position: fixed !important;
+    z-index: 250 !important;
+  }
 }
