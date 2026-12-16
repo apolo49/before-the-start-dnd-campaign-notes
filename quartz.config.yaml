@@ -40,6 +40,11 @@ configuration:
         tertiary: "#84a59d"
         highlight: "rgba(143, 159, 169, 0.15)"
         textHighlight: "#b3aa0288"
+  links:
+    markdownLinkResolution: shortest
+  contentIndex:
+    enableSiteMap: true
+    enableRSS: true
 plugins:
   - source: "@quartz-community/obsidian-flavored-markdown"
     enabled: true
@@ -60,17 +65,9 @@ plugins:
   - source: "@quartz-community/table-of-contents"
     enabled: true
     order: 50
-  - source: "@quartz-community/crawl-links"
-    enabled: true
-    options:
-      markdownLinkResolution: shortest
-    order: 60
   - source: "@quartz-community/description"
     enabled: true
     order: 70
-  - source: "@quartz-community/hard-line-breaks"
-    enabled: true
-    order: 90
   - source: "@quartz-community/encrypted-pages"
     enabled: true
     options:
@@ -78,17 +75,8 @@ plugins:
       iterations: 600000
       passwordField: password
     order: 900
-    layout:
-      position: body
-      priority: 100
-      display: all
   - source: "@quartz-community/alias-redirects"
     enabled: true
-  - source: "@quartz-community/content-index"
-    enabled: true
-    options:
-      enableSiteMap: true
-      enableRSS: true
   - source: "@quartz-community/favicon"
     enabled: true
   - source: "@quartz-community/cname"
@@ -190,7 +178,7 @@ plugins:
     enabled: true
     options:
       links:
-        github: https://github.com/jackyzha0/quartz
+        GitHub: https://github.com/jackyzha0/quartz
         Discord Community: https://discord.gg/cRFFHYye7t
   - source: "@quartz-community/spacer"
     enabled: true
@@ -214,8 +202,6 @@ plugins:
         - aliases
       excludedProperties: []
       hidePropertiesView: true
-      delimiters: ---
-      language: yaml
     order: 5
     layout:
       position: beforeBody
@@ -271,6 +257,12 @@ plugins:
     options:
       label: Open a random note
       includeCurrentPage: false
+  - source: "github:apolo49/random-featured-article"
+    enabled: true
+    order: 50
+    options:
+      textOnly: true
+      showFullArticleLink: true
 layout:
   groups:
     toolbar:
@@ -283,10 +275,6 @@ layout:
         beforeBody: []
         left: []
         right: []
-    content:
-      positions:
-        right:
-          - random-page-button
     folder:
       exclude:
         - reader-mode
