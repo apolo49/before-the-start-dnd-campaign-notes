@@ -65,6 +65,12 @@ plugins:
   - source: "@quartz-community/table-of-contents"
     enabled: true
     order: 50
+    options:
+      maxDepth: 5
+      layout: modern
+    layout:
+      position: right
+      priority: 30
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -107,7 +113,7 @@ plugins:
         fontSize: 0.6
         opacityScale: 1
         removeTags: []
-        showTags: true
+        showTags: false
         enableRadial: false
       globalGraph:
         drag: true
