@@ -15,10 +15,10 @@
       "installedAt": "2026-12-15T16:52:32.765Z"
     },
     "quartz-random-note": {
-      "source": "github:UndefeatedOrca/quartz-random-note",
-      "resolved": "https://github.com/UndefeatedOrca/quartz-random-note.git",
-      "commit": "e294e3ec0e3ac3b83d0e7a19ecf454c0beb30972",
-      "installedAt": "2026-12-15T16:52:32.767Z"
+      "source": "github:apolo49/quartz-random-note",
+      "resolved": "https://github.com/apolo49/quartz-random-note.git",
+      "commit": "ac95619f7ad5e088fa9ba95f45c9041e4680f17f",
+      "installedAt": "2026-12-17T16:01:31.369Z"
     },
     "random-featured-article": {
       "source": "github:apolo49/random-featured-article",
