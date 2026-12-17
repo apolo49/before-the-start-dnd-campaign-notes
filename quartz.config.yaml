@@ -251,7 +251,7 @@ plugins:
     enabled: true
     options: {}
     order: 50
-  - source: github:UndefeatedOrca/quartz-random-note
+  - source: github:apolo49/quartz-random-note
     enabled: true
     order: 50
     options:
