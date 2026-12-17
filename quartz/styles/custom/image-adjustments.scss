@@ -501,3 +501,7 @@ body {
   .img-adj-list :is(ul, ol) {
     display: flow-root;
   }
+
+  .callout.cards > .callout-content  a > span.internal-embed.media-embed.image-embed.is-loaded > img {
+    margin-top: 0px !important;
+  }
