@@ -269,6 +269,13 @@ plugins:
     options:
       textOnly: true
       showFullArticleLink: true
+  - source: "github:apolo49/did-you-know"
+    enabled: true
+    order: 50
+    options:
+      sources:
+        - campaign-2-facts.json
+      factsPerDay: 10
 layout:
   groups:
     toolbar:

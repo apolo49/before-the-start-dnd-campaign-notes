@@ -1,215 +1,854 @@
 [
-  "... that Big Beefy Bob was born in Svampen, in the Kingdom of Weinland, in 1757 IOG?",
-  "... that Big Beefy Bob joined the Cult of Paroshinat as a child?",
-  "... that Big Beefy Bob has set out to recruit for his cult and see the world beyond it?",
-  "... that Big Beefy Bob's little orange hat is adorned with the symbol of the cult he belongs to?",
-  "... that Big Beefy Bob is tormented by visions called Dead Dreams?",
-  "... that Big Beefy Bob converses with an entity called the First Puli through his Soul Stone?",
-  "... that Big Beefy Bob was the one who sentenced the murderer of Captain Mari Shkari aboard the Zoraneset?",
-  "... that Big Beefy Bob, a half-orc, was made captain of an imperial battleship?",
-  "... that Ellowen Aurelian Vale is the only child of the Duke of Brackenfall and heir to the duchy?",
-  "... that Ellowen can read classical Solari, Common and Aeikas?",
-  "... that Ellowen is a half-elf wizard bound to the Water Stone?",
-  "... that Ellowen has recognised the Prince as her betrothed but has not told her companions?",
-  "... that Ellowen's owl familiar, Thumpwick, is extremely loyal but disobeys whenever he chooses?",
-  "... that Ellowen's betrothal to the Prince was declared in a letter written in Aeikas by the Emperor himself?",
-  "... that the Emperor's betrothal letter promises the Duke of Brackenfall's House the protection of the Tagaminase?",
-  "... that the Emperor's betrothal letter warns that the Vanguard will arrive to escort Ellowen and will not announce themselves twice?",
-  "... that the betrothal rites are set for the Festival of the Unconquered Sun in the Solar Basilica of Amphos?",
-  "... that Ellowen carries a book at least 1,300 years old, bound in white leather with a single red stone set into its cover?",
-  "... that Ellowen's book was found by Riley in the archives of the Temple to Tolaume in Amphos?",
-  "... that Ellowen's book speaks to her in Aeikas during her nightly meditation, one verse at a time?",
-  "... that the verses of Ellowen's book are the memoir of Atiri, a man born in Solaum who was enslaved in Itrea?",
-  "... that Evangeline Marquis, known as Yvaquis, was born in Sassux, the capital of the Kingdom of Eivia?",
-  "... that Yvaquis is a human cleric bound to the Earth Stone?",
-  "... that Yvaquis can commune with the land and reshape terrain through the Earth Stone?",
-  "... that Yvaquis's true identity was exposed aboard the Zoraneset when she instinctively reacted to the name of a missing Eivian princess?",
-  "... that John Ironchest is an Eldritch Knight and champion bodybuilder from the Duchy of Dornsia?",
-  "... that John Ironchest was discovered by the party at a World Bodybuilding Order competition in Pithertara?",
-  "... that John Ironchest's veteran's border-guard badge cut the price of a pass-port from fifty gold to twenty?",
-  "... that John Ironchest bears the Power element, defined by discipline, endurance and devotion to self-improvement?",
-  "... that John Ironchest was summoned to Pithertara by a letter from Leofric Wordbear, Emissary of the World Bodybuilding Order?",
-  "... that John gave a young traveller named Ulriki a Shield spell scroll and a hand-written workout regimen?",
-  "... that Rhoda of the Shimmering Moontide was born beneath the full moon over the bioluminescent Shimmering Moonrise Reefs?",
-  "... that Rhoda was a merfairy bard who carries a self-built glowing drum?",
-  "... that Rhoda's lore-songs were once used to record wars, treaties and forgotten heroes?",
-  "... that Rhoda left the Council of Tides to live as a wandering performer on land?",
-  "... that Riley, known as the Freedom Cat, is a half-Tabaxi rogue born in Amphos in 1762 IOG?",
-  "... that Riley was raised by his adoptive father, a Goliath named Wrensu?",
-  "... that Riley began the heist on the Temple to Tolaume and became bound to the Fire Stone?",
-  "... that Riley is a local hero to the poor of Amphos?",
-  "... that Riley is the cook of the Zoraneset?",
-  "... that Riley invented the Rileywich, a sandwich with a growing family of variants?",
-  "... that the Grilled Cheese Rileywich was born in Pithertara when Riley freed his face from a table with the heat of his Fire Stone?",
-  "... that the first Rileywich was made at the Heavy Head Inn on the road to Aklebe?",
-  "... that Woubble, the party's gelatinous ooze companion, speaks in broken Common and a great many blorps?",
-  "... that Woubble can bounce up to ten feet?",
-  "... that the puppy Pupolas Crate is so cute that attacks made against him are at disadvantage?",
-  "... that Pupolas Crate once belonged to Dashos, the murderer of Captain Mari Shkari?",
-  "... that Frank the Rock was found outside the Temple to Tolaume in Amphos by Big Beefy Bob, who gave it googly eyes?",
-  "... that Frank the Rock has a fragment of carved lettering on its back that nobody has deciphered (in game)?",
-  "... that Ulriki, nicknamed Old Ricky by John Ironchest, walked 270 days from Jantani in the Caliphate of Lqlima to Akrossa?",
-  "... that Peles, known as Pez, is a seventeen-year-old rower aboard the Zoraneset who idolises John Ironchest?",
-  "... that Peles embraced a misspelling of his name in John Ironchest's signature as his new, more confident identity?",
-  "... that Tabtab, apothecary to the Prince, is a so-called catfire of tabaxi and elven blood who appears to be about sixteen?",
-  "... that Tabtab recognised Lady Ellowen at the Panting Shadow?",
-  "... that a diary found in Tabtab's room recorded medication and dosages for the Prince's headaches?",
-  "... that the Prince of the Eastern Solaran Empire appears to be about twenty?",
-  "... that the Prince was once seen quietly winning a game of cups at the Panting Shadow?",
-  "... that the party has glimpsed the Prince aboard a royal ship bound for Itrea?",
-  "... that Zenshoran Hagashar, commander of the Tagaminase, is known as the Lion of the East?",
-  "... that Zenshoran Hagashar is a Tabaxi born in Daxing who emigrated west about twenty-five years ago?",
-  "... that Zenshoran Hagashar has brought eastern knowledge and experimental weaponry to the Tagaminase?",
-  "... that Zenshoran Hagashar is rumoured to have quietly intervened on behalf of the Freedom Cat?",
-  "... that Wrensu chose the targets for thefts from the archives of the Great Palace to the Elemental Stones at the Temple to Tolaume?",
-  "... that Mari Shkari, captain of the Zoraneset, was a Grung?",
-  "... that Mari Shkari kept a short-handed crew in order by giving members of the party officer roles?",
-  "... that Dashos, whose name was read as \"Das Hos\" by Big Beefy Bob , murdered Captain Mari Shkari believing it was the will of the war god Nari?",
-  "... that Masha, a Firbolg cleric, bombed the Great Palace of Amphos with black powder, despite the recipe not being known by anyone west of Daxing?",
-  "... that Masha was beheaded at Pithertara on the 4th of Hanomi 1782 IOG for attempted regicide and terrorism?",
-  "... that Masha was gambling at the Panting Shadow to earn money to reach Itrea?",
-  "... that the World Bodybuilding Order describes its gatherings as weighings of those who still hold their shape against time and unrest?",
-  "... that a damaged manuscript on the Tabaxi was compiled by Kallisthenos Haemi of the Bureau of Imperial Records in Amphos?",
-  "... that the manuscript on the Tabaxi was commissioned under Emperor Bardashes in 1779 IOG?",
-  "... that the manuscript on the Tabaxi draws on the records of the First Embassy to Daxing?",
-  "... that large portions of the manuscript on the Tabaxi have been burnt away or omitted?",
-  "... that the manuscript on the Tabaxi includes slave-market records from Itrea?",
-  "... that the author of the Note From Ailushi In Villa declares he will henceforth be known as Puli Ailushi Libisai?",
-  "... that the author of the Note From Ailushi In Villa admits stealing the name of an ancient Arksi to hide a name that must not be known?",
-  "... that Solari Fire, or Tolaunena Pashor, is made from petroleum, honey, tree sap and resin?",
-  "... that Solari Fire is expelled under pressure from bow-mounted siphons and clings to whatever it strikes?",
-  "... that the recipe for Solari Fire is a closely guarded state secret of the Eastern Solaran Empire?",
-  "... that the Zoraneset carries Solari Fire, which her crew uneasily admit endangers the ship herself?",
-  "... that Solari Fire from the Zoraneset was used against the merfolk?",
-  "... that the Elemental Stones are said to bind themselves to chosen possessors, though no one knows why they choose as they do?",
-  "... that the Fire Stone presses its bearer to act, while the Water Stone responds like a spilt cup?",
-  "... that the Earth Stone is described as patient and the Soul Stone as one that reveals and remembers?",
-  "... that to hold an Elemental Stone is said to be not to wield power but to be shaped by it?",
-  "... that Ellowen's Water Stone told her the Elemental Stones were once eight and are now seven?",
-  "... that the First Puli's messages are cryptic and symbolic, and it has never acted with open hostility?",
-  "... that Aklebe is the seat of Aklebe Province and home to 1,365 Aklebians?",
-  "... that the gambling den known as the Panting Shadow stands in Aklebe?",
-  "... that Akrossa, a town of 1,254 people in Athmolis Province, lies just south of the empire's northern border with the Duchy of Dornsia?",
-  "... that a soldier at the border of The Eastern Solari Empire and the Duchy of Dornsia gave John a veteran's badge for listening to his troubles?",
-  "... that Amphos, capital of the Eastern Solaran Empire, has a population of 249,852?",
-  "... that Amphos was refounded as the imperial capital by Puli Komitani roughly seven hundred years ago?",
-  "... that the Academy of the Arcane, the Great Palace and the Temple to Tolaume all stand in Amphos?",
-  "... that the poorer districts of Amphos include the Northern Slums?",
-  "... that Dons, called Dorns in the Horngenhau tongue, is the capital of the Duchy of Dornsia?",
-  "... that Itrea is a holy city-state with a population of 9,865?",
-  "... that the summit trial of Mount Aemi begins from the holy city of Itrea?",
-  "... that Myrneleu is a coastal town of 1,985 people in Rhithon Province?",
-  "... that Myrneleu lies on the pilgrim route towards Itria Province?",
-  "... that Neneia is a village of just 363 people in Itria Province?",
-  "... that Pithertara, a coastal provincial capital of 8,158 people, has a chapter of the World Bodybuilding Order?",
-  "... that a blackened obelisk from the era of Puli Komitani stands unremarked in the great market square of Pithertara?",
-  "... that Sassux, the capital of the Kingdom of Eivia, is a city of 11,751 people in the County of Aberteiraber?",
-  "... that Solaum is the city whose founding marks year zero of the Solari calendar?",
-  "... that Wiesen, capital of the Duchy of Brackenfall, has a population of 5,621?",
-  "... that Wiesen lies in Wiess County of the Duchy of Brackenfall and is the birthplace of Ellowen Aurelian Vale?",
-  "... that the Divine Kingdom of Solara took the motto Shila Arami Solaumiko?",
-  "... that the Divine Kingdom of Solara is a divine elected monarchy governed from Solaum?",
-  "... that the Duchy of Brackenfall uses Old Common and Aeikas as its official languages?",
-  "... that the Duchy of Brackenfall is known for its libraries, monasteries and fertile farmland?",
-  "... that the Eastern Solaran Empire is administered through fortified keeps that issue travel papers?",
-  "... that the Eastern Solaran Empire garrisons its territory with a standing military under the Donpotes da Tagaminase?",
-  "... that an imperial pass-port makes the empire answerable for a traveller's safety even in a foreign land?",
-  "... that the Zoraneset is a bireme dromon-class battleship of the Eastern Solaran Empire?",
-  "... that the Zoraneset carries a complement of 250 crew and officers?",
-  "... that the Zoraneset is armed with a bow-mounted siphon, ballistae and side-mounted shields?",
-  "... that the Zoraneset is rowed in harbour and sails on the open sea?",
-  "... that the Zoraneset has a hold large enough for livestock and warhorses?",
-  "... that the Zoraneset left Pithertara on the 5th of Hanomi 1782 IOG for Myrneleu?",
-  "... that the officers of the Zoraneset now include a half-orc captain, a half-elf quartermaster and a half-Tabaxi cook?",
-  "... that the party's heist on the Temple to Tolaume began on the 1st of Hanomi 1782 IOG?",
-  "... that the Zoraneset reached Pithertara a little after half past one on the 4th of Hanomi 1782 IOG?",
-  "... that a World Bodybuilding Order strongman exhibition was under way in Pithertara when the party arrived?",
-  "... that John learned in Pithertara that Ellowen's disappearance had become a formal diplomatic incident?",
-  "... that Earth is the element that lets its user control the ground around them?",
-  "... that Earth is associated with the colour green?",
-  "... that Fire is associated with the colour red and its obelisk stands in Itrea?",
-  "... that the Solari call the element of Fire Iri, while the Qatha call it Ejatuni?",
-  "... that the element of Fire counts the mage Atiri among its previous possessors?",
-  "... that Ice is the element that allows its user to freeze and unfreeze water, and is associated with ice white?",
-  "... that Power is an element that manifests as raw strength, discipline and will, and its exact nature remains poorly understood?",
-  "... that Power is associated with Tyrian purple?",
-  "... that Soul is the element that lets its user commune with the dead, control the undead and lift curses?",
-  "... that Soul is associated with the colour black, and the Solari call it Uni?",
-  "... that the First Puli is among the previous possessors of the Soul element?",
-  "... that the Soul element's spells run from Spare the Dying to True Resurrection?",
-  "... that Water is associated with the colour blue?",
-  "... that Wind, also called Air, is associated with the colour azure?",
-  "... that the Solari word for the Wind element, Mu, literally means air?",
-  "... that the elements are held to be the ultimate form of magic, magic in its natural state?",
-  "... that elemental magic was far more common before the Convergence and now appears only when people of powerful magical lines are born with the gift?",
-  "... that mana is a lifeforce-like energy that allows a living being to use magic, and elementals have more of it than other beings?",
-  "... that a creature that exhausts its mana grows tired and may faint until it recovers?",
-  "... that the mage Atiri was born in the slums of Solaum, outside the Buno Walls?",
-  "... that Atiri's birth name is unknown, because he forgot it shortly after he was kidnapped?",
-  "... that Atiri was captured by bandits and sold into slavery in Itrea?",
-  "... that Atiri escaped slavery by killing his masters with fire, using magic for the first time?",
-  "... that Atiri began training with an elf?",
-  "... that Atiri's teacher gave him the name Aetor, meaning the One Who Knows, which the Solari language softened to Atiri?",
-  "... that Atiri began recording his findings in the Atiric Texts, said to hold secrets only the chosen may use?",
-  "... that Atiri reached enlightenment at the peak of Mount Aemi?",
-  "... that Atiri's teacher considered him his equal after his enlightenment on Mount Aemi?",
-  "... that Atiri's teacher vanished, and Atiri refused to believe his teacher died?",
-  "... that Atiri founded the Atiri Centre of Magical Excellence in Solaum?",
-  "... that Atiri died in Solaum?",
-  "... that most of the many works attributed to Atiri are fakes?",
-  "... that the Man in White prefers to observe rather than act, and speaks in short riddles?",
-  "... that there are myths that long ago a beam of light of every colour covered the sky?",
-  "... that Puli Numini, second Arksi of Solaum, created the Solari calendar to track sacrifices and feasts to the gods?",
-  "... that the Empire of Solara was formed when the Solari Republic became an empire?",
-  "... that the first emperor of Solara took the name Puli Ailushi Libisai?",
-  "... that Shuzi is the king of the gods and the god of the sky, lightning and thunder?",
-  "... that Dasa Bari, the King of the Dead, was originally a god of fertile land and mineral wealth?",
-  "... that Horki is both the god of the underworld and the punisher of broken oaths, and his name also means the underworld itself?",
-  "... that Mirti, the personification of Death, was considered taboo to name or write because doing so was said to draw her attention?",
-  "... that historians describe Mirti as pale Death who kicks her way into the hovels of the poor and the towers of kings alike?",
-  "... that Nalkuri, the god of merchants and thieves, was thought one and the same by the Solari because of the unfair trade of ancient Solaum?",
-  "... that Nalkuri is also the guide of souls to the underworld?",
-  "... that Nalkuri is known by four epithets: the Merchant, the Thief, the Traveller and the Trickster?",
-  "... that Oriliani, the god of twilight, is named for the Solari word for the green flash seen at dusk?",
-  "... that Oriliani's symbols include the setting sun, the owl, an impaled dragon and a book?",
-  "... that Oriliani does not interfere with the world as the other gods do, but nudges it?",
-  "... that Shommi, the god of sleep, is a brother of Death and his name literally means sleep?",
-  "... that Maropi, the god of dreams, is the son of Shommi and appears in dreams in human form?",
-  "... that Aushuzi, the goddess of dawn, is the sister of Oriliani and is known as the Bringer of Light?",
-  "... that Zabirusi, the god of the west wind, is the gentlest of the winds and the messenger of spring?",
-  "... that Etara, the Qatha goddess of love and war, is called the queen of heaven?",
-  "... that the Kararunena are great demons of the underworld?",
-  "... that the Solari calendar counts years from the founding of Solaum, called IOG for Ip Osurbaiko Gumdit?",
-  "... that the Solari calendar has thirteen months of twenty-eight days, each named for a god?",
-  "... that the first Solari month, Hanomi, is named for the god of doors, beginnings and passageways?",
-  "... that the Qatha Calendar is counted in twelve-year cycles and cannot count backwards?",
-  "... that a Pituki, a Solari unit of length, measures about 1.25 metres in the Eastern Solaran Empire?",
-  "... that the Lidrami, a Solari unit of mass, grew from about 300 grams to about 329 grams in the Eastern Solaran Empire?",
-  "... that Ebibu, the language of the Qatha, is considered one of the oldest languages in existence?",
-  "... that the Ebibu script was invented by a distant land that has since lost contact with the Qatha?",
-  "... that the Umare of Mareden are a solitary, all-female race with horse-like ears and tails?",
-  "... that the highest peak of Mount Aemi stands 3,052 metres above sea level?",
-  "... that in Solari and Aeia mythology, Mount Aemi is the home of the gods?",
-  "... that Mount Aemi lies south of Itrea and entirely within the Eastern Solaran Empire as an enclave of the City State of Itrea?",
-  "... that Villentiari Isle's settlements are Villentiari, Ducata, Athrene, Sotonti and Margolilu?",
-  "... that there are at least four legendary artifacts in the world?",
-  "... that Big Beefy Bob's best friend the First Puli is likely dead?",
-  "... that the word Puli is a Solari word that has a meaning?",
-  "... that Riley's house was burned down by the authorities in Amphos?",
-  "... that Yvaquis left her home when she was just 15?",
-  "... that John Ironchest found his rock on the roadside just laying there?",
-  "... that Riley's lute is not his own?",
-  "... that Riley's lute is made of a rare wood that is not found in the Eastern Solaran Empire?",
-  "... that Riley's lute has ornate gold inlays and an Eagle carved into the back of the scroll?",
-  "... that Riley's lute has a name, but he refuses to tell anyone what it is?",
-  "... that Riley's lute has never fallen out of tune?",
-  "... that Ellowen has more lore artifacts in her inventory than anyone else?",
-  "... that Ellowen's book is a lore artifact?",
-  "... that in the capital of the Eastern Solari Empire, Amphos, that there are only 2 recorded people of tabaxi descent, not including the slums?",
-  "... that Big Beefy Bob likely has more things figured out than he lets on?",
-  "... that Big Beefy Bob does not know how to lie?",
-  "... that Big Beefy Bob has a very strong sense of right and wrong?",
-  "... that Big Beefy Bob has an impeccible sense of fashion?",
-  "... that Big Beefy Bob has a very strong sense of loyalty?",
-  "... that Campaign 1 never happened?"
+  {
+    "id": "dyk-001",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] was born in [[Svampen]], in the [[Kingdom of Weinland]], in [[Setting/Semantics/Dating/index|1757 IOG]]?"
+  },
+  {
+    "id": "dyk-002",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] joined the [[Cult of Paroshinat]] as a child?"
+  },
+  {
+    "id": "dyk-003",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] has set out to recruit for [[Cult of Paroshinat|his cult]] and see the world beyond it?"
+  },
+  {
+    "id": "dyk-004",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob's]] [[Big Beefy Bob's Little Orange Hat|little orange hat]] is adorned with the symbol of [[Cult of Paroshinat|the cult]] he belongs to?"
+  },
+  {
+    "id": "dyk-005",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] is tormented by visions called [[Elements#Soul Stone|Dead Dreams]]?"
+  },
+  {
+    "id": "dyk-006",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] converses with an entity called the [[First Puli]] through his [[Elements#Soul Stone|Soul Stone]]?"
+  },
+  {
+    "id": "dyk-007",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] was the one who sentenced the [[Dashos|murderer]] of Captain [[Mari Shkari]] aboard [[The Zoraneset]]?"
+  },
+  {
+    "id": "dyk-008",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]], a half-orc, was made captain of [[The Zoraneset|an imperial battleship]]?"
+  },
+  {
+    "id": "dyk-009",
+    "text": "... that [[Ellowen Aurelian Vale]] is the only child of the [[Alaric Aurelian Vale - Player Notes|Duke of Brackenfall]] and heir to [[Duchy of Brackenfall|the duchy]]?"
+  },
+  {
+    "id": "dyk-010",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]] can read classical [[Solari]], Common and [[Aeikas]]?"
+  },
+  {
+    "id": "dyk-011",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]] is a half-elf wizard bound to the [[Elements#Water Stone|Water Stone]]?"
+  },
+  {
+    "id": "dyk-012",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]] has recognised [[The Prince - Player Notes|the Prince]] as her betrothed but has not told her companions?"
+  },
+  {
+    "id": "dyk-013",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]]'s owl familiar, [[Thumpwick]], is extremely loyal but disobeys whenever he chooses?"
+  },
+  {
+    "id": "dyk-014",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]]'s betrothal to [[The Prince - Player Notes|the Prince]] was declared in a letter written in [[Aeikas]] by the Emperor himself?"
+  },
+  {
+    "id": "dyk-015",
+    "text": "... that the Emperor's betrothal letter promises the [[Alaric Aurelian Vale - Player Notes|Duke of Brackenfall]]'s House the protection of the [[Tagaminase]]?"
+  },
+  {
+    "id": "dyk-016",
+    "text": "... that the Emperor's betrothal letter warns that [[The Solaris Vanguard|the Vanguard]] will arrive to escort [[Ellowen Aurelian Vale|Ellowen]] and will not announce themselves twice?"
+  },
+  {
+    "id": "dyk-017",
+    "text": "... that the betrothal rites are set for the [[Festival of the Unconquered Sun]] in the [[Solar Basilica of Amphos|Solar Basilica]] of [[Amphos]]?"
+  },
+  {
+    "id": "dyk-018",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]] carries a book at least 1,300 years old, bound in white leather with a single red stone set into its cover?"
+  },
+  {
+    "id": "dyk-019",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]]'s book was found by [[Riley - Player Notes|Riley]] in the archives of the [[Amphos#Temple to Tolaume|Temple to Tolaume]] in [[Amphos]]?"
+  },
+  {
+    "id": "dyk-020",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]]'s book speaks to her in [[Aeikas]] during her nightly meditation, one verse at a time?"
+  },
+  {
+    "id": "dyk-021",
+    "text": "... that the verses of [[Ellowen Aurelian Vale|Ellowen]]'s book are the memoir of [[Atiri - Player Notes]], a man born in [[Solaum]] who was enslaved in [[Itrea]]?"
+  },
+  {
+    "id": "dyk-022",
+    "text": "... that [[Evangeline Marquis]], known as Yvaquis, was born in [[Sassux]], the capital of the [[Kingdom of Eivia]]?"
+  },
+  {
+    "id": "dyk-023",
+    "text": "... that [[Evangeline Marquis|Yvaquis]] is a human cleric bound to the [[Elements#Earth Stone|Earth Stone]]?"
+  },
+  {
+    "id": "dyk-024",
+    "text": "... that [[Evangeline Marquis|Yvaquis]] can commune with the land and reshape terrain through the [[Elements#Earth Stone|Earth Stone]]?"
+  },
+  {
+    "id": "dyk-025",
+    "text": "... that [[Evangeline Marquis|Yvaquis]]'s true identity was exposed aboard [[The Zoraneset|the Zoraneset]] when she instinctively reacted to the name of a missing [[Kingdom of Eivia|Eivian]] princess?"
+  },
+  {
+    "id": "dyk-026",
+    "text": "... that [[John Ironchest - Player Notes|John Ironchest]] is an Eldritch Knight and champion bodybuilder from the [[Duchy of Dornsia]]?"
+  },
+  {
+    "id": "dyk-027",
+    "text": "... that [[John Ironchest - Player Notes|John Ironchest]] was discovered by the party at a [[World Bodybuilding Order]] competition in [[Pithertara]]?"
+  },
+  {
+    "id": "dyk-028",
+    "text": "... that [[John Ironchest - Player Notes|John Ironchest]]'s veteran's border-guard badge cut the price of a pass-port from fifty gold to twenty?"
+  },
+  {
+    "id": "dyk-029",
+    "text": "... that [[John Ironchest - Player Notes|John Ironchest]] bears the [[Elements#Power Stone|Power element]], defined by discipline, endurance and devotion to self-improvement?"
+  },
+  {
+    "id": "dyk-030",
+    "text": "... that [[John Ironchest - Player Notes|John Ironchest]] was summoned to [[Pithertara]] by a letter from [[Leofric Wordbear - Player Notes|Leofric Wordbear]], Emissary of the [[World Bodybuilding Order]]?"
+  },
+  {
+    "id": "dyk-031",
+    "text": "... that [[John Ironchest - Player Notes|John Ironchest]] gave a young traveller named [[Ulriki]] a Shield spell scroll and a hand-written workout regimen?"
+  },
+  {
+    "id": "dyk-032",
+    "text": "... that [[Rhoda of the Shimmering Moontide - Player Notes|Rhoda of the Shimmering Moontide]] was born beneath the full moon over the bioluminescent [[Shimmering Moonrise Reefs]]?"
+  },
+  {
+    "id": "dyk-033",
+    "text": "... that [[Rhoda of the Shimmering Moontide - Player Notes|Rhoda]] was a merfairy bard who carries a self-built glowing drum?"
+  },
+  {
+    "id": "dyk-034",
+    "text": "... that [[Rhoda of the Shimmering Moontide - Player Notes|Rhoda]]'s lore-songs were once used to record wars, treaties and forgotten heroes?"
+  },
+  {
+    "id": "dyk-035",
+    "text": "... that [[Rhoda of the Shimmering Moontide - Player Notes|Rhoda]] left the [[Council of Tides]] to live as a wandering performer on land?"
+  },
+  {
+    "id": "dyk-036",
+    "text": "... that [[Riley - Player Notes|Riley]], known as the Freedom Cat, is a half-Tabaxi rogue born in [[Amphos]] in [[Setting/Semantics/Dating/index|1762 IOG]]?"
+  },
+  {
+    "id": "dyk-037",
+    "text": "... that [[Riley - Player Notes|Riley]] was raised by his adoptive father, a Goliath named [[Wrensu - Player Notes|Wrensu]]?"
+  },
+  {
+    "id": "dyk-038",
+    "text": "... that [[Riley - Player Notes|Riley]] began the heist on the [[Amphos#Temple to Tolaume|Temple to Tolaume]] and became bound to the [[Elements#Fire Stone|Fire Stone]]?"
+  },
+  {
+    "id": "dyk-039",
+    "text": "... that [[Riley - Player Notes|Riley]] is a local hero to the poor of [[Amphos]]?"
+  },
+  {
+    "id": "dyk-040",
+    "text": "... that [[Riley - Player Notes|Riley]] is the cook of [[The Zoraneset|the Zoraneset]]?"
+  },
+  {
+    "id": "dyk-041",
+    "text": "... that [[Riley - Player Notes|Riley]] invented the [[Rileywich]], a sandwich with a growing family of variants?"
+  },
+  {
+    "id": "dyk-042",
+    "text": "... that the [[Rileywich#Grilled Cheese Rileywich|Grilled Cheese Rileywich]] was born in [[Pithertara]] when [[Riley - Player Notes|Riley]] freed his face from a table with the heat of his [[Elements#Fire Stone|Fire Stone]]?"
+  },
+  {
+    "id": "dyk-043",
+    "text": "... that the first [[Rileywich]] was made at the [[Heavy Head Inn]] on the road to [[Aklebe]]?"
+  },
+  {
+    "id": "dyk-044",
+    "text": "... that [[Woubble]], the party's gelatinous ooze companion, speaks in broken Common and a great many blorps?"
+  },
+  {
+    "id": "dyk-045",
+    "text": "... that [[Woubble]] can bounce up to ten feet?"
+  },
+  {
+    "id": "dyk-046",
+    "text": "... that the puppy [[Pupolas Crate]] is so cute that attacks made against him are at disadvantage?"
+  },
+  {
+    "id": "dyk-047",
+    "text": "... that [[Pupolas Crate]] once belonged to [[Dashos]], the murderer of Captain [[Mari Shkari]]?"
+  },
+  {
+    "id": "dyk-048",
+    "text": "... that [[Frank the Rock]] was found outside the [[Amphos#Temple to Tolaume|Temple to Tolaume]] in [[Amphos]] by [[Big Beefy Bob - Player Notes|Big Beefy Bob]], who gave it googly eyes?"
+  },
+  {
+    "id": "dyk-049",
+    "text": "... that [[Frank the Rock]] has a fragment of carved lettering on its back that nobody has deciphered (in game)?"
+  },
+  {
+    "id": "dyk-050",
+    "text": "... that [[Ulriki]], nicknamed Old Ricky by [[John Ironchest - Player Notes|John Ironchest]], walked 270 days from [[Jantani]] in the [[Caliphate of Lqlima]] to [[Akrossa]]?"
+  },
+  {
+    "id": "dyk-051",
+    "text": "... that [[Peles]], known as Pez, is a seventeen-year-old rower aboard [[The Zoraneset]] who idolises [[John Ironchest - Player Notes|John Ironchest]]?"
+  },
+  {
+    "id": "dyk-052",
+    "text": "... that [[Peles]] embraced a misspelling of his name in [[John Ironchest - Player Notes|John Ironchest]]'s signature as his new, more confident identity?"
+  },
+  {
+    "id": "dyk-053",
+    "text": "... that [[Tabtab - Player Notes|Tabtab]], apothecary to [[The Prince - Player Notes|The Prince]], is a so-called catfire of tabaxi and elven blood who appears to be about sixteen?"
+  },
+  {
+    "id": "dyk-054",
+    "text": "... that [[Tabtab - Player Notes|Tabtab]] recognised [[Ellowen Aurelian Vale|Lady Ellowen]] at [[Aklebe#The Panting Shadow|The Panting Shadow]]?"
+  },
+  {
+    "id": "dyk-055",
+    "text": "... that a diary found in [[Tabtab - Player Notes|Tabtab]]'s room recorded medication and dosages for [[The Prince - Player Notes|The Prince]]'s headaches?"
+  },
+  {
+    "id": "dyk-056",
+    "text": "... that [[The Prince - Player Notes|The Prince]] of the [[Empire of Solara|Eastern Solaran Empire]] appears to be about twenty?"
+  },
+  {
+    "id": "dyk-057",
+    "text": "... that [[The Prince - Player Notes|The Prince]] was once seen quietly winning a game of cups at [[Aklebe#The Panting Shadow|The Panting Shadow]]?"
+  },
+  {
+    "id": "dyk-058",
+    "text": "... that the party has glimpsed [[The Prince - Player Notes|The Prince]] aboard a royal ship bound for [[Itrea]]?"
+  },
+  {
+    "id": "dyk-059",
+    "text": "... that [[Zenshoran Hagashar]], commander of the [[Tagaminase]], is known as the Lion of the East?"
+  },
+  {
+    "id": "dyk-060",
+    "text": "... that [[Zenshoran Hagashar]] is a Tabaxi born in [[Daxing]] who emigrated west about twenty-five years ago?"
+  },
+  {
+    "id": "dyk-061",
+    "text": "... that [[Zenshoran Hagashar]] has brought eastern knowledge and experimental weaponry to the [[Tagaminase]]?"
+  },
+  {
+    "id": "dyk-062",
+    "text": "... that [[Zenshoran Hagashar]] is rumoured to have quietly intervened on behalf of [[Riley - Player Notes|the Freedom Cat]]?"
+  },
+  {
+    "id": "dyk-063",
+    "text": "... that [[Wrensu - Player Notes|Wrensu]] chose the targets for thefts from the archives of [[Amphos#The Great Palace of Amphos|the Great Palace]] to the [[Elements|Elemental Stones]] at the [[Amphos#Temple to Tolaume|Temple to Tolaume]]?"
+  },
+  {
+    "id": "dyk-064",
+    "text": "... that [[Mari Shkari]], captain of [[The Zoraneset]], was a Grung?"
+  },
+  {
+    "id": "dyk-065",
+    "text": "... that [[Mari Shkari]] kept a short-handed crew in order by giving members of the party officer roles?"
+  },
+  {
+    "id": "dyk-066",
+    "text": "... that [[Dashos]], whose name was read as \"Das Hos\" by [[Big Beefy Bob - Player Notes|Big Beefy Bob]], murdered Captain [[Mari Shkari]] believing it was the will of the war god [[Nari]]?"
+  },
+  {
+    "id": "dyk-067",
+    "text": "... that [[Masha]], a Firbolg cleric, bombed [[The Great Palace of Amphos]] with black powder, despite the recipe not being known by anyone west of [[Daxing]]?"
+  },
+  {
+    "id": "dyk-068",
+    "text": "... that [[Masha]] was beheaded at [[Pithertara]] on the [[Setting/Semantics/Dating/index|4th of Hanomi 1782 IOG]] for attempted regicide and terrorism?"
+  },
+  {
+    "id": "dyk-069",
+    "text": "... that [[Masha]] was gambling at [[Aklebe#The Panting Shadow|The Panting Shadow]] to earn money to reach [[Itrea]]?"
+  },
+  {
+    "id": "dyk-070",
+    "text": "... that the [[World Bodybuilding Order]] has previously described its gatherings as weighings of those who still hold their shape against time and unrest?"
+  },
+  {
+    "id": "dyk-071",
+    "text": "... that [[Manuscript on Tabaxi|a damaged manuscript on the Tabaxi]] was compiled by [[Kallisthenos Haemi]] of the [[Bureau of Imperial Records]] in [[Amphos]]?"
+  },
+  {
+    "id": "dyk-072",
+    "text": "... that the [[Manuscript on Tabaxi]] was commissioned under [[Emperor Bardashes]] in [[Setting/Semantics/Dating/index|1779 IOG]]?"
+  },
+  {
+    "id": "dyk-073",
+    "text": "... that the [[Manuscript on Tabaxi]] draws on the records of the First Embassy to [[Daxing]]?"
+  },
+  {
+    "id": "dyk-074",
+    "text": "... that large portions of the [[Manuscript on Tabaxi]] have been burnt away or omitted?"
+  },
+  {
+    "id": "dyk-075",
+    "text": "... that the [[Manuscript on Tabaxi]] includes slave-market records from [[Itrea]]?"
+  },
+  {
+    "id": "dyk-076",
+    "text": "... that the author of the [[Note From Ailushi In Villa]] declares he will henceforth be known as [[Puli Ailushi Libisai]]?"
+  },
+  {
+    "id": "dyk-077",
+    "text": "... that the author of the [[Note From Ailushi In Villa]] admits stealing the name of an ancient Arksi to hide a name that must not be known?"
+  },
+  {
+    "id": "dyk-078",
+    "text": "... that Solari Fire, or [[Tolaunena Pashor]], is made from petroleum, honey, tree sap and resin?"
+  },
+  {
+    "id": "dyk-079",
+    "text": "... that [[Tolaunena Pashor|Solari Fire]] is expelled under pressure from bow-mounted siphons and clings to whatever it strikes?"
+  },
+  {
+    "id": "dyk-080",
+    "text": "... that the recipe for [[Tolaunena Pashor|Solari Fire]] is a closely guarded state secret of the [[Empire of Solara|Eastern Solaran Empire]]?"
+  },
+  {
+    "id": "dyk-081",
+    "text": "... that [[The Zoraneset]] carries [[Tolaunena Pashor|Solari Fire]], which her crew uneasily admit endangers the ship herself?"
+  },
+  {
+    "id": "dyk-082",
+    "text": "... that [[Tolaunena Pashor|Solari Fire]] from [[The Zoraneset]] was used against the merfolk?"
+  },
+  {
+    "id": "dyk-083",
+    "text": "... that the [[Elements|Elemental Stones]] are said to bind themselves to chosen possessors, though no one knows why they choose as they do?"
+  },
+  {
+    "id": "dyk-084",
+    "text": "... that the [[Elements#Fire Stone|Fire Stone]] presses its bearer to act, while the [[Elements#Water Stone|Water Stone]] responds like a spilt cup?"
+  },
+  {
+    "id": "dyk-085",
+    "text": "... that the [[Elements#Earth Stone|Earth Stone]] is described as patient and the [[Elements#Soul Stone|Soul Stone]] as one that reveals and remembers?"
+  },
+  {
+    "id": "dyk-086",
+    "text": "... that, according to [[Atiri - Player Notes|Atiri]], to hold an [[Elements|Elemental Stone]] is said to be not to wield power but to be shaped by it?"
+  },
+  {
+    "id": "dyk-087",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]]'s [[Elements#Water Stone|Water Stone]] told her the [[Elements|Elemental Stones]] were once eight and are now seven?"
+  },
+  {
+    "id": "dyk-088",
+    "text": "... that the [[First Puli]]'s messages are cryptic and symbolic, and it has never acted with open hostility?"
+  },
+  {
+    "id": "dyk-089",
+    "text": "... that [[Aklebe]] is the seat of [[Aklebe Province]] and home to 1,365 Aklebians?"
+  },
+  {
+    "id": "dyk-090",
+    "text": "... that the gambling den known as [[Aklebe#The Panting Shadow|The Panting Shadow]] stands in [[Aklebe]]?"
+  },
+  {
+    "id": "dyk-091",
+    "text": "... that [[Akrossa]], a town of 1,254 people in [[Athmolis Province]], lies just south of [[Empire of Solara|the empire]]'s northern border with the [[Duchy of Dornsia]]?"
+  },
+  {
+    "id": "dyk-092",
+    "text": "... that a soldier at the border of [[Empire of Solara|The Eastern Solari Empire]] and the [[Duchy of Dornsia]] gave [[John Ironchest - Player Notes|John]] a veteran's badge for listening to his troubles?"
+  },
+  {
+    "id": "dyk-093",
+    "text": "... that [[Amphos]], capital of the [[Empire of Solara|Eastern Solaran Empire]], has a population of 249,852?"
+  },
+  {
+    "id": "dyk-094",
+    "text": "... that [[Amphos]] was refounded as the [[Empire of Solara|imperial]] capital by [[Puli Komitani - Player Notes|Puli Komitani]] roughly seven hundred years ago?"
+  },
+  {
+    "id": "dyk-095",
+    "text": "... that the [[Amphos#Academy of the Arcane|Academy of the Arcane]], the [[Amphos#The Great Palace of Amphos|Great Palace]] and the [[Amphos#Temple to Tolaume|Temple to Tolaume]] all stand in [[Amphos]]?"
+  },
+  {
+    "id": "dyk-096",
+    "text": "... that the poorer districts of [[Amphos]] include the [[Amphos#Northern Slums|Northern Slums]]?"
+  },
+  {
+    "id": "dyk-097",
+    "text": "... that [[Dons]], called Dorns in the [[Horngenhau]] tongue, is the capital of the [[Duchy of Dornsia]]?"
+  },
+  {
+    "id": "dyk-098",
+    "text": "... that [[Itrea]] is a [[City State of Itrea|holy city-state]] with a population of 9,865?"
+  },
+  {
+    "id": "dyk-099",
+    "text": "... that the summit trial of [[Mount Aemi]] begins from the holy city of [[Itrea]]?"
+  },
+  {
+    "id": "dyk-100",
+    "text": "... that [[Myrneleu]] is a coastal town of 1,985 people in [[Rhithon Province]]?"
+  },
+  {
+    "id": "dyk-101",
+    "text": "... that [[Myrneleu]] lies on the pilgrim route towards [[Itria Province]]?"
+  },
+  {
+    "id": "dyk-102",
+    "text": "... that [[Neneia]] is a village of just 363 people in [[Itria Province]]?"
+  },
+  {
+    "id": "dyk-103",
+    "text": "... that [[Pithertara]], a coastal provincial capital of 8,158 people, has a chapter of the [[World Bodybuilding Order]]?"
+  },
+  {
+    "id": "dyk-104",
+    "text": "... that a blackened obelisk from the era of [[Puli Komitani - Player Notes|Puli Komitani]] stands unremarked in the great market square of [[Pithertara]]?"
+  },
+  {
+    "id": "dyk-105",
+    "text": "... that [[Sassux]], the capital of the [[Kingdom of Eivia]], is a city of 11,751 people in the [[County of Aberteiraber]]?"
+  },
+  {
+    "id": "dyk-106",
+    "text": "... that [[Solaum]] is the city whose founding marks year zero of the [[Setting/Semantics/Dating/index|Solari calendar]]?"
+  },
+  {
+    "id": "dyk-107",
+    "text": "... that [[Wiesen]], capital of the [[Duchy of Brackenfall]], has a population of 5,621?"
+  },
+  {
+    "id": "dyk-108",
+    "text": "... that [[Wiesen]] lies in [[Wiess County]] of the [[Duchy of Brackenfall]] and is the birthplace of [[Ellowen Aurelian Vale]]?"
+  },
+  {
+    "id": "dyk-109",
+    "text": "... that the [[Divine Kingdom of Solara]] took the motto Shila Arami Solaumiko?"
+  },
+  {
+    "id": "dyk-110",
+    "text": "... that the [[Divine Kingdom of Solara]] is a divine elected monarchy governed from [[Solaum]]?"
+  },
+  {
+    "id": "dyk-111",
+    "text": "... that the [[Duchy of Brackenfall]] uses Old Common and [[Aeikas]] as its official languages?"
+  },
+  {
+    "id": "dyk-112",
+    "text": "... that the [[Duchy of Brackenfall]] is known for its libraries, monasteries and fertile farmland?"
+  },
+  {
+    "id": "dyk-113",
+    "text": "... that the [[Empire of Solara|Eastern Solaran Empire]] is administered through fortified keeps that can issue travel papers?"
+  },
+  {
+    "id": "dyk-114",
+    "text": "... that the [[Empire of Solara|Eastern Solaran Empire]] garrisons its territory with a [[Tagaminase|standing military]] under the [[Tagaminase#Structure of Command|Donpotes da Tagaminase]]?"
+  },
+  {
+    "id": "dyk-115",
+    "text": "... that an [[Empire of Solara|imperial]] pass-port makes the empire answerable for a traveller's safety even in a foreign land?"
+  },
+  {
+    "id": "dyk-116",
+    "text": "... that [[The Zoraneset]] was a bireme dromon-class battleship of the [[Empire of Solara|Eastern Solaran Empire]]?"
+  },
+  {
+    "id": "dyk-117",
+    "text": "... that [[The Zoraneset]] carries a complement of 250 crew and officers?"
+  },
+  {
+    "id": "dyk-118",
+    "text": "... that [[The Zoraneset]] is armed with a bow-mounted siphon, ballistae and side-mounted shields?"
+  },
+  {
+    "id": "dyk-119",
+    "text": "... that [[The Zoraneset]] is rowed in harbour and sails on the open sea?"
+  },
+  {
+    "id": "dyk-120",
+    "text": "... that [[The Zoraneset]] has a hold large enough for livestock and warhorses?"
+  },
+  {
+    "id": "dyk-121",
+    "text": "... that [[The Zoraneset]] left [[Pithertara]] on the [[Setting/Semantics/Dating/index|5th of Hanomi 1782 IOG]] for [[Myrneleu]]?"
+  },
+  {
+    "id": "dyk-122",
+    "text": "... that the officers of the [[The Zoraneset]] now include a [[Big Beefy Bob - Player Notes|half-orc captain]], [[Ellowen Aurelian Vale - Player Notes|a half-elf quartermaster]] and a [[Riley - Player Notes|half-Tabaxi cook]]?"
+  },
+  {
+    "id": "dyk-123",
+    "text": "... that the party's heist on the [[Solaum#Temple to Tolaume|Temple to Tolaume]] began on the [[Setting/Semantics/Dating/index|1st of Hanomi 1782 IOG]]?"
+  },
+  {
+    "id": "dyk-124",
+    "text": "... that [[The Zoraneset]] reached [[Pithertara]] a little after half past one on the [[Setting/Semantics/Dating/index|4th of Hanomi 1782 IOG]]?"
+  },
+  {
+    "id": "dyk-125",
+    "text": "... that a [[World Bodybuilding Order]] strongman exhibition was under way in [[Pithertara]] when the party arrived?"
+  },
+  {
+    "id": "dyk-126",
+    "text": "... that [[John Ironchest - Player Notes|John]] learned in [[Pithertara]] that [[Ellowen Aurelian Vale|Ellowen]]'s disappearance had become a formal diplomatic incident?"
+  },
+  {
+    "id": "dyk-127",
+    "text": "... that [[Elements#Earth Stone|Earth]] is the element that lets its user control the ground around them?"
+  },
+  {
+    "id": "dyk-128",
+    "text": "... that [[Elements#Earth Stone|Earth]] is associated with the colour green?"
+  },
+  {
+    "id": "dyk-129",
+    "text": "... that [[Elements#Fire Stone|Fire]] is associated with the colour red and its obelisk stands in [[Itrea]]?"
+  },
+  {
+    "id": "dyk-130",
+    "text": "... that the Solari call the element of Fire Iri, while the Qatha call it Ejatuni?"
+  },
+  {
+    "id": "dyk-131",
+    "text": "... that the element of [[Elements#Fire Stone|Fire]] counts the mage [[Atiri - Player Notes|Atiri]] among its previous possessors?"
+  },
+  {
+    "id": "dyk-132",
+    "text": "... that [[Elements#Ice Stone|Ice]] is the element that allows its user to freeze and unfreeze water, and is associated with ice white?"
+  },
+  {
+    "id": "dyk-133",
+    "text": "... that [[Elements#Power Stone|Power]] is an element that manifests as raw strength, discipline and will, and its exact nature remains poorly understood?"
+  },
+  {
+    "id": "dyk-134",
+    "text": "... that [[Elements#Power Stone|Power]] is associated with Tyrian purple?"
+  },
+  {
+    "id": "dyk-135",
+    "text": "... that [[Elements#Soul Stone|Soul]] is the element that lets its user commune with the dead, control the undead and lift curses?"
+  },
+  {
+    "id": "dyk-136",
+    "text": "... that [[Elements#Soul Stone|Soul]] is associated with the colour black, and the Solari call it Uni?"
+  },
+  {
+    "id": "dyk-137",
+    "text": "... that the [[First Puli]] is among the previous possessors of the [[Elements#Soul Stone|Soul]] element?"
+  },
+  {
+    "id": "dyk-138",
+    "text": "... that the [[Elements#Soul Stone|Soul]] element's spells run from Spare the Dying to True Resurrection?"
+  },
+  {
+    "id": "dyk-139",
+    "text": "... that [[Elements#Water Stone|Water]] is associated with the colour blue?"
+  },
+  {
+    "id": "dyk-140",
+    "text": "... that [[Elements#Wind Stone|Wind]], also called Air, is associated with the colour azure?"
+  },
+  {
+    "id": "dyk-141",
+    "text": "... that the Solari word for the Wind element, Mu, literally means air?"
+  },
+  {
+    "id": "dyk-142",
+    "text": "... that the elements are held to be the ultimate form of magic, magic in its natural state?"
+  },
+  {
+    "id": "dyk-143",
+    "text": "... that elemental magic was far more common before the Convergence and now appears only when people of powerful magical lines are born with the gift?"
+  },
+  {
+    "id": "dyk-144",
+    "text": "... that mana is a lifeforce-like energy that allows a living being to use magic, and elementals have more of it than other beings?"
+  },
+  {
+    "id": "dyk-145",
+    "text": "... that a creature that exhausts its mana grows tired and may faint until it recovers?"
+  },
+  {
+    "id": "dyk-146",
+    "text": "... that the mage [[Atiri - Player Notes|Atiri]] was born in the slums of [[Solaum]], outside the [[Buno Walls]]?"
+  },
+  {
+    "id": "dyk-147",
+    "text": "... that [[Atiri - Player Notes|Atiri]]'s birth name is unknown, because he forgot it shortly after he was kidnapped?"
+  },
+  {
+    "id": "dyk-148",
+    "text": "... that [[Atiri - Player Notes|Atiri]] was captured by bandits and sold into slavery in [[Itrea]]?"
+  },
+  {
+    "id": "dyk-149",
+    "text": "... that [[Atiri - Player Notes|Atiri]] escaped slavery by killing his masters with fire, using magic for the first time?"
+  },
+  {
+    "id": "dyk-150",
+    "text": "... that [[Atiri - Player Notes|Atiri]] began training with an elf?"
+  },
+  {
+    "id": "dyk-151",
+    "text": "... that [[Atiri - Player Notes|Atiri]]'s teacher gave him the name Aetor, meaning the One Who Knows, which the Solari language softened to Atiri?"
+  },
+  {
+    "id": "dyk-152",
+    "text": "... that [[Atiri - Player Notes|Atiri]] began recording his findings in the [[Ellowen's Book|Atiric Texts]], said to hold secrets only the chosen may use?"
+  },
+  {
+    "id": "dyk-153",
+    "text": "... that [[Atiri - Player Notes|Atiri]] reached enlightenment at the peak of [[Mount Aemi]]?"
+  },
+  {
+    "id": "dyk-154",
+    "text": "... that [[Atiri - Player Notes|Atiri]]'s teacher considered him his equal after his enlightenment on [[Mount Aemi]]?"
+  },
+  {
+    "id": "dyk-155",
+    "text": "... that [[Atiri - Player Notes|Atiri]]'s teacher vanished, and [[Atiri - Player Notes|Atiri]] refused to believe his teacher died?"
+  },
+  {
+    "id": "dyk-156",
+    "text": "... that [[Atiri - Player Notes|Atiri]] founded the [[Atiri Centre of Magical Excellence]] in [[Solaum]]?"
+  },
+  {
+    "id": "dyk-157",
+    "text": "... that [[Atiri - Player Notes|Atiri]] died in [[Solaum]]?"
+  },
+  {
+    "id": "dyk-158",
+    "text": "... that most of the many works attributed to [[Atiri - Player Notes|Atiri]] are fakes?"
+  },
+  {
+    "id": "dyk-159",
+    "text": "... that [[The Man in White]] prefers to observe rather than act, and speaks in short riddles?"
+  },
+  {
+    "id": "dyk-160",
+    "text": "... that there are myths that long ago a beam of light of every colour covered the sky?"
+  },
+  {
+    "id": "dyk-161",
+    "text": "... that [[Puli Numini]], second Arksi of [[Solaum]], created the [[Setting/Semantics/Dating/index|Solari calendar]] to track sacrifices and feasts to the gods?"
+  },
+  {
+    "id": "dyk-162",
+    "text": "... that the [[Empire of Solara]] was formed when the [[Solari Republic]] became an empire?"
+  },
+  {
+    "id": "dyk-163",
+    "text": "... that the first emperor of Solara took the name [[Puli Ailushi Libisai]]?"
+  },
+  {
+    "id": "dyk-164",
+    "text": "... that [[Shuzi]] is the king of the gods and the god of the sky, lightning and thunder?"
+  },
+  {
+    "id": "dyk-165",
+    "text": "... that [[Dasa Bari]], the King of the Dead, was originally a god of fertile land and mineral wealth?"
+  },
+  {
+    "id": "dyk-166",
+    "text": "... that [[Horki]] is both the god of the underworld and the punisher of broken oaths, and his name also means the underworld itself?"
+  },
+  {
+    "id": "dyk-167",
+    "text": "... that [[Mirti]], the personification of Death, was considered taboo to name or write because doing so was said to draw her attention?"
+  },
+  {
+    "id": "dyk-168",
+    "text": "... that historians describe [[Mirti]] as pale Death who kicks her way into the hovels of the poor and the towers of kings alike?"
+  },
+  {
+    "id": "dyk-169",
+    "text": "... that [[Nalkuri]], the god of merchants and thieves, was thought one and the same by the Solari because of the unfair trade of ancient Solaum?"
+  },
+  {
+    "id": "dyk-170",
+    "text": "... that [[Nalkuri]] is also the guide of souls to the underworld?"
+  },
+  {
+    "id": "dyk-171",
+    "text": "... that [[Nalkuri]] is known by four epithets: the Merchant, the Thief, the Traveller and the Trickster?"
+  },
+  {
+    "id": "dyk-172",
+    "text": "... that [[Oriliani]], the god of twilight, is named for the Solari word for the green flash seen at dusk?"
+  },
+  {
+    "id": "dyk-173",
+    "text": "... that [[Oriliani]]'s symbols include the setting sun, the owl, an impaled dragon and a book?"
+  },
+  {
+    "id": "dyk-174",
+    "text": "... that [[Oriliani]] does not interfere with the world as the other gods do, but nudges it?"
+  },
+  {
+    "id": "dyk-175",
+    "text": "... that [[Shommi]], the god of sleep, is a brother of Death and his name literally means sleep?"
+  },
+  {
+    "id": "dyk-176",
+    "text": "... that [[Maropi]], the god of dreams, is the son of [[Shommi]] and appears in dreams in human form?"
+  },
+  {
+    "id": "dyk-177",
+    "text": "... that [[Aushuzi]], the goddess of dawn, is the sister of [[Oriliani]] and is known as the Bringer of Light?"
+  },
+  {
+    "id": "dyk-178",
+    "text": "... that [[Zabirusi]], the god of the west wind, is the gentlest of the winds and the messenger of spring?"
+  },
+  {
+    "id": "dyk-179",
+    "text": "... that [[Etara]], the [[Qatha]] goddess of love and war, is called the queen of heaven?"
+  },
+  {
+    "id": "dyk-180",
+    "text": "... that the [[Kararunena]] are great demons of the underworld?"
+  },
+  {
+    "id": "dyk-181",
+    "text": "... that the [[Setting/Semantics/Dating/index|Solari calendar]] counts years from the founding of [[Solaum]], called IOG for Ip Osurbaiko Gumdit?"
+  },
+  {
+    "id": "dyk-182",
+    "text": "... that the [[Setting/Semantics/Dating/index|Solari calendar]] has thirteen months of twenty-eight days, each named for a god?"
+  },
+  {
+    "id": "dyk-183",
+    "text": "... that the first Solari month, Hanomi, is named for [[Hanoshi|the god of doors, beginnings and passageways]]?"
+  },
+  {
+    "id": "dyk-184",
+    "text": "... that the [[Setting/Semantics/Dating/index|Qatha Calendar]] is counted in twelve-year cycles and cannot count backwards?"
+  },
+  {
+    "id": "dyk-185",
+    "text": "... that a [[Pituki]], a Solari unit of length, measures about 1.25 metres in the [[Empire of Solara|Eastern Solaran Empire]]?"
+  },
+  {
+    "id": "dyk-186",
+    "text": "... that the [[Lidrami]], a Solari unit of mass, grew from about 300 grams to about 329 grams in the [[Empire of Solara|Eastern Solaran Empire]]?"
+  },
+  {
+    "id": "dyk-187",
+    "text": "... that [[Ebibu]], the language of the [[Qatha]], is considered one of the oldest languages in existence?"
+  },
+  {
+    "id": "dyk-188",
+    "text": "... that the [[Ebibu]] script was invented by a distant land that has since lost contact with the [[Qatha]]?"
+  },
+  {
+    "id": "dyk-189",
+    "text": "... that the [[Umare]] of [[Mareden]] are a solitary, all-female race with horse-like ears and tails?"
+  },
+  {
+    "id": "dyk-190",
+    "text": "... that the highest peak of [[Mount Aemi]] stands 3,052 metres (or 2441 [[Pituki]]) above sea level?"
+  },
+  {
+    "id": "dyk-191",
+    "text": "... that in Solari and Aeia mythology, [[Mount Aemi]] is the home of the gods?"
+  },
+  {
+    "id": "dyk-192",
+    "text": "... that [[Mount Aemi]] lies south of [[Itrea]] and entirely within the [[Empire of Solara|Eastern Solaran Empire]] as an enclave of the [[City State of Itrea]]?"
+  },
+  {
+    "id": "dyk-193",
+    "text": "... that [[Villentiari Isle]]'s settlements are [[Villentiari]], [[Ducata]], [[Athrene]], [[Sotonti]] and [[Margolilu]]?"
+  },
+  {
+    "id": "dyk-194",
+    "text": "... that there are at least four legendary artifacts in the world?"
+  },
+  {
+    "id": "dyk-195",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]]'s best friend the [[First Puli]] is likely dead?"
+  },
+  {
+    "id": "dyk-196",
+    "text": "... that the word Puli is a Solari word that has a meaning?"
+  },
+  {
+    "id": "dyk-197",
+    "text": "... that [[Riley - Player Notes|Riley]]'s house was burned down by the authorities in [[Amphos]]?"
+  },
+  {
+    "id": "dyk-198",
+    "text": "... that [[Evangeline Marquis|Yvaquis]] left her home when she was just 15?"
+  },
+  {
+    "id": "dyk-199",
+    "text": "... that [[John Ironchest - Player Notes|John Ironchest]] found his [[Elements#Power Stone|rock]] on the roadside just laying there?"
+  },
+  {
+    "id": "dyk-200",
+    "text": "... that [[Riley - Player Notes|Riley]]'s [[The Prince's Lute|lute]] is not his own?"
+  },
+  {
+    "id": "dyk-201",
+    "text": "... that [[Riley - Player Notes|Riley]]'s [[The Prince's Lute|lute]] is made of a rare wood that is not found in the [[Empire of Solara|Eastern Solaran Empire]]?"
+  },
+  {
+    "id": "dyk-202",
+    "text": "... that [[Riley - Player Notes|Riley]]'s [[The Prince's Lute|lute]] has ornate gold inlays and an Eagle carved into the back of the scroll?"
+  },
+  {
+    "id": "dyk-203",
+    "text": "... that [[Riley - Player Notes|Riley]]'s [[The Prince's Lute|lute]] has a name, but he refuses to tell anyone what it is?"
+  },
+  {
+    "id": "dyk-204",
+    "text": "... that [[Riley - Player Notes|Riley]]'s [[The Prince's Lute|lute]] has never fallen out of tune?"
+  },
+  {
+    "id": "dyk-205",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]] has more lore artifacts in her inventory than anyone else?"
+  },
+  {
+    "id": "dyk-206",
+    "text": "... that [[Ellowen Aurelian Vale|Ellowen]]'s [[Ellowen's Book|book]] is a lore artifact?"
+  },
+  {
+    "id": "dyk-207",
+    "text": "... that in the capital of the [[Empire of Solara|Eastern Solari Empire]], [[Amphos]], that there are [[Manuscript on Tabaxi|only 2 recorded people of tabaxi descent, not including the slums]]?"
+  },
+  {
+    "id": "dyk-208",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] likely has more things figured out than he lets on?"
+  },
+  {
+    "id": "dyk-209",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] does not know how to lie?"
+  },
+  {
+    "id": "dyk-210",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] has a very strong sense of right and wrong?"
+  },
+  {
+    "id": "dyk-211",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] has an [[Big Beefy Bob's Little Orange Hat|impeccible sense of fashion]]?"
+  },
+  {
+    "id": "dyk-212",
+    "text": "... that [[Big Beefy Bob - Player Notes|Big Beefy Bob]] has a very strong sense of loyalty?"
+  },
+  {
+    "id": "dyk-213",
+    "text": "... that [[Campaign 1 - Before the Start/index|Campaign 1]] never happened?"
+  }
 ]

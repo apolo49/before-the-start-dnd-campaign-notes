@@ -7,6 +7,12 @@
       "commit": "643c586fbda00a9f8edec4164f5adb456fefcf84",
       "installedAt": "2026-12-15T16:52:32.797Z"
     },
+    "did-you-know": {
+      "source": "github:apolo49/did-you-know",
+      "resolved": "https://github.com/apolo49/did-you-know.git",
+      "commit": "8a0469fe6e6156ead209043781d67fcf40483a2e",
+      "installedAt": "2026-12-18T16:45:11.622Z"
+    },
     "quartz-image-zoom": {
       "source": "github:TimoStahl/quartz-image-zoom#spa_fix",
       "resolved": "https://github.com/TimoStahl/quartz-image-zoom.git",
